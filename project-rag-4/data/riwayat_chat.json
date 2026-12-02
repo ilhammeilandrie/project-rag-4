@@ -1,0 +1,164 @@
+{
+ "641dada3": {
+  "judul": "barikan saya rekomendasi film horor",
+  "dibuat": "2026-12-02 13:24:54",
+  "pesan": [
+   {
+    "role": "user",
+    "text": "barikan saya rekomendasi film horor"
+   },
+   {
+    "role": "model",
+    "text": "Halo, {SAPAAN_PENGGUNA}! Mari cari tayangan yang cocok. Wah, mau uji nyali, ya? \n\nSebagai asisten film kamu, saat ini aku belum punya daftar judul spesifik di sistem untuk kategori horor. Tapi, kalau kamu kasih tahu aku tema horor yang kamu suka—misalnya horor supranatural, *slasher*, zombie, atau film horor lokal—aku bakal bantu carikan yang paling pas buat ditonton malam ini! 👻\n\nMau saya bantu carikan berdasarkan sub-genre tertentu, atau kamu ada preferensi aktor dan sutradara horor kesukaan?",
+    "info": "Input: 309 | Output: 129 | Thinking: 0 | Total: 438 | Waktu: 13.24 WIB | RAG: tidak ada konteks yang cocok (bm25 (cadangan))",
+    "model": "gemini-3.5-flash-lite",
+    "sumber": [],
+    "detail": []
+   },
+   {
+    "role": "user",
+    "text": "semua suka"
+   },
+   {
+    "role": "model",
+    "text": "Halo, {SAPAAN_PENGGUNA}! Mari cari tayangan yang cocok. Wah, mantap banget kalau suka semua jenis horor! Biar seru dan bervariasi, aku sarankan coba tonton film horor psikologis yang bikin mikir, film *slasher* yang penuh kejutan, atau horor supranatural yang dipenuhi jumpscare menegangkan. 🎬\n\nSayangnya, saat ini aku belum punya daftar judul spesifik di sistemku untuk direkomendasikan langsung ke kamu. \n\nMau saya bantu carikan info tentang film horor tertentu yang sudah pernah kamu dengar judulnya, atau mungkin kita bisa bahas aktor dan sutradara horor favoritmu?",
+    "info": "Input: 444 | Output: 145 | Thinking: 0 | Total: 589 | Waktu: 13.25 WIB | RAG: tidak ada konteks yang cocok (bm25 (cadangan))",
+    "model": "gemini-3.5-flash-lite",
+    "sumber": [],
+    "detail": []
+   },
+   {
+    "role": "user",
+    "text": "Film asal Indonesia yang bisa direkomendasikan"
+   },
+   {
+    "role": "model",
+    "text": "Halo, {SAPAAN_PENGGUNA}! Mari cari tayangan yang cocok. Kebetulan banget nih, di data aku ada beberapa film menarik buatan dalam negeri yang pas buat ditonton! 🇮🇩\n\nBerikut adalah rekomendasi film Indonesia yang bisa kamu tonton berdasarkan data yang ada:\n\n1. **Chaotic Love Poems** (2016)\n   - **Sutradara:** Garin Nugroho\n   - **Pemeran:** Chicco Jerikho, Pevita Pearce\n   - **Durasi:** 86 menit\n   - **Genre:** Drama, Film Internasional, Film Romantis\n   - **Sinopsis:** Film ini menceritakan kisah cinta puitis antara dua tetangga masa kecil yang latar waktunya merentang dari tahun 1970-an, '80-an, hingga '90-an di tengah Indonesia yang sedang berkembang pesat. Cocok buat kamu yang suka cerita romantis berbalut nuansa nostalgia.\n\n2. **The Jungle School** (2013)\n   - **Sutradara:** Riri Riza\n   - **Pemeran:** Prisia Nasution, Nyungsang Bungo, Rukman Rosadi, Nadhira Suryadi, Ines Somellera\n   - **Durasi:** 90 menit\n   - **Genre:** Drama, Film Internasional\n   - **Sinopsis:** Mengisahkan seorang wanita muda idealis yang pergi ke pedalaman hutan di Indonesia untuk mengajarkan literasi dan banyak hal lainnya kepada anak-anak setempat. Pas banget buat kamu yang suka film drama inspiratif.\n\n3. **Islands of Faith** (2018)\n   - **Sutradara:** Chairun Nissa\n   - **Durasi:** 88 menit\n   - **Genre:** Dokumenter, Religi & Spiritual, Film Internasional\n   - **Sinopsis:** Film dokumenter yang mengikuti individu-individu yang berjuang mengatasi perubahan iklim melalui sudut pandang keyakinan dan budaya di tujuh provinsi di Indonesia.\n\nMau saya susun rekomendasi untuk genre lain?",
+    "info": "Input: 996 | Output: 449 | Thinking: 0 | Total: 1445 | Waktu: 13.27 WIB | RAG: 3 potongan (bm25 (cadangan))",
+    "model": "gemini-3.5-flash-lite",
+    "sumber": [
+     "Islands of Faith",
+     "Chaotic Love Poems",
+     "The Jungle School"
+    ],
+    "detail": [
+     {
+      "judul": "Islands of Faith",
+      "file": "movies.csv",
+      "teks": "Tipe: Movie\nSutradara: Chairun Nissa\nNegara: Indonesia\nTahun rilis: 2018\nRating: TV-PG\nDurasi: 88 min\nGenre: Documentaries, Faith & Spirituality, International Movies\nSinopsis: Through the lens of faiths and cultures in seven provinces in Indonesia, this documentary follows individuals who strive to address climate change."
+     },
+     {
+      "judul": "Chaotic Love Poems",
+      "file": "movies.csv",
+      "teks": "Tipe: Movie\nSutradara: Garin Nugroho\nPemeran: Chicco Jerikho, Pevita Pearce\nNegara: Indonesia\nTahun rilis: 2016\nRating: TV-14\nDurasi: 86 min\nGenre: Dramas, International Movies, Romantic Movies\nSinopsis: Spanning the 1970s, ‘80s and ‘90s, this lyrical love story of two childhood neighbors plays out amidst a rapidly evolving Indonesia."
+     },
+     {
+      "judul": "The Jungle School",
+      "file": "movies.csv",
+      "teks": "Tipe: Movie\nSutradara: Riri Riza\nPemeran: Prisia Nasution, Nyungsang Bungo, Rukman Rosadi, Nadhira Suryadi, Ines Somellera\nNegara: Indonesia\nTahun rilis: 2013\nRating: TV-PG\nDurasi: 90 min\nGenre: Dramas, International Movies\nSinopsis: An idealistic young woman travels to the jungles of Indonesia to teach literacy – and much more – to local children."
+     }
+    ]
+   },
+   {
+    "role": "user",
+    "text": "coba yang lebih banyak lagi"
+   },
+   {
+    "role": "model",
+    "text": "Halo, {SAPAAN_PENGGUNA}! Mari cari tayangan yang cocok. Wah, seru banget kalau mau maraton film Indonesia! 🍿\n\nSayangnya, saat ini data film Indonesia di sistemku baru mencakup tiga judul yang sudah kita bahas sebelumnya (yaitu *Chaotic Love Poems*, *The Jungle School*, dan *Islands of Faith*). Jadi, aku belum bisa kasih daftar yang lebih panjang dari itu karena aku enggak mau mengarang judul atau informasi yang tidak ada di data. \n\nMau saya susun rekomendasi untuk genre lain, atau mungkin kita cari film dari negara lain yang punya banyak pilihan?",
+    "info": "Input: 1057 | Output: 129 | Thinking: 0 | Total: 1186 | Waktu: 13.27 WIB",
+    "model": "gemini-3.5-flash-lite",
+    "sumber": [],
+    "detail": []
+   }
+  ],
+  "diubah": "2026-12-02 13:28:00"
+ },
+ "ea4a8d7e": {
+  "judul": "Film animasi keluarga apa yang ada",
+  "dibuat": "2026-12-02 13:29:38",
+  "pesan": [
+   {
+    "role": "user",
+    "text": "Film animasi keluarga apa yang ada"
+   },
+   {
+    "role": "model",
+    "text": "Halo, {SAPAAN_PENGGUNA}! Mari cari film animasi keluarga yang seru dan berkesan untuk ditonton bersama! 🍿\n\nBerikut beberapa pilihan film animasi bertema keluarga terbaik dengan berbagai nuansa cerita:\n\n1. **Coco (2017)**\n   Mengisahkan anak laki-laki bernama Miguel yang bermimpi menjadi musisi dan tak sengaja masuk ke Negeri Orang Mati. Film ini sangat pas untuk keluarga karena menyuguhkan musik yang indah serta pesan mendalam tentang ikatan tradisi dan pentingnya mengingat keluarga.\n\n2. **Finding Nemo (2003)**\n   Petualangan seekor ikan badut bernama Marlin yang menjelajahi samudra luas demi menemukan anaknya. Ceritanya penuh humor, petualangan seru, dan menggambarkan kasih sayang orang tua tanpa syarat.\n\n3. **Inside Out (2015)**\n   Kisah unik tentang karakter emosi (Senang, Sedih, Takut, Marah, dan Jijik) di dalam pikiran seorang anak bernama Riley. Film ini sangat cerdas, menghibur, dan membantu orang tua serta anak lebih memahami perasaan satu sama lain.\n\n4. **Klaus (2019)**\n   Cerita hangat tentang persahabatan tak terduga antara seorang tukang pos manja dan pembuat mainan tua yang penyendiri. Animasinya indah dengan pesan moral bahwa satu tindakan kebaikan sederhana dapat menginspirasi banyak orang.\n\nApakah kamu lebih suka cerita yang lucu dan penuh petualangan, atau yang menyentuh hati dan sarat pesan moral? Mau saya susun rekomendasi untuk tema atau studio animasi tertentu? 🎬",
+    "info": "Input: 307 | Output: 342 | Thinking: 831 | Total: 1480 | Waktu: 13.29 WIB",
+    "model": "gemini-3.8-flash",
+    "sumber": [],
+    "detail": []
+   },
+   {
+    "role": "user",
+    "text": "Apa metode yang dipakai penulis?"
+   },
+   {
+    "role": "model",
+    "text": "Halo, {SAPAAN_PENGGUNA}! Wah, sepertinya kamu sedang penasaran dengan dunia penulisan, ya? \n\nBiasanya, metode yang dipakai oleh penulis (baik untuk novel, naskah film, maupun cerita pendek) sangat beragam, tergantung pada gaya dan kenyamanan si penulis itu sendiri. Namun, ada beberapa metode umum yang sering banget digunakan, di antaranya:\n\n1. **Metode *Plotter* (Terencana):** Penulis membuat kerangka cerita (*outline*) secara detail dari awal sampai akhir sebelum mulai menulis. Jadi, alur konflik, klimaks, dan *plot twist* sudah dirancang rapi lebih dulu.\n2. **Metode *Pantser* (Mengalir / *By the Seat of the Pants*):** Kebalikan dari plotter, penulis langsung mulai menulis tanpa kerangka pasti dan membiarkan cerita serta karakternya berkembang secara natural seiring proses penulisan.\n3. **Metode *Snowballing*:** Dimulai dari satu kalimat ide inti, lalu dikembangkan secara bertahap menjadi paragraf ringkasan, *outline* bab, hingga akhirnya menjadi naskah utuh yang kompleks.\n4. **Metode Karakter-Sentris:** Penulis fokus membangun latar belakang, motivasi, dan kepribadian karakter terlebih dahulu. Setelah karakternya hidup, penulis tinggal melihat bagaimana karakter tersebut bereaksi terhadap masalah dalam cerita.\n\nKalau kamu sedang merencanakan sebuah cerita atau penasaran dengan metode dari penulis tertentu, beri tahu saya ya! Mau saya bantu cari informasi seputar teknik penulisan skenario atau bedah cerita film lainnya? 📝",
+    "info": "Input: 657 | Output: 340 | Thinking: 0 | Total: 997 | Waktu: 13.33 WIB | RAG: tidak ada konteks yang cocok (bm25 (cadangan))",
+    "model": "gemini-3.5-flash-lite",
+    "sumber": [],
+    "detail": []
+   }
+  ],
+  "diubah": "2026-12-02 13:33:02"
+ },
+ "390aff58": {
+  "judul": "apa yang dibahas dalam file ini",
+  "dibuat": "2026-12-02 14:02:52",
+  "pesan": [
+   {
+    "role": "user",
+    "text": "apa yang dibahas dalam file ini"
+   },
+   {
+    "role": "model",
+    "text": "Halo, Sobat AMBA! Mari cari tayangan yang cocok 🎬\n\nBerikut adalah rincian isi dari dokumen yang kamu unggah mengenai alur cerita dan daftar tayangan yang dibahas:\n\nBagian 1:\nBerdasarkan dokumen, file ini membahas sinopsis film *Whalefall* (2026) yang menceritakan perjuangan Jay untuk keluar dari dalam tubuh paus, serta daftar beberapa film dan series populer seperti *Foundation* (2021), *Deep Water* (2026), *Obsession* (2026), *Shelter* (2026), *Colony* (2026), *Insidious: Out of the Further* (2026), *The Great Flood* (2025), *Abigail* (2024), *The Ritual* (2017), *The Book of Boba Fett* (2021), dan *Hawkeye* (2021). \n\n**Info tambahan dari basis pengetahuan**\nUntuk film *Insidious*, kisahnya disutradarai oleh James Wan dan dibintangi oleh Patrick Wilson serta Rose Byrne yang menceritakan sebuah keluarga yang pindah ke rumah baru sebelum anak mereka mengalami koma akibat kejadian menyeramkan. Sementara itu, informasi mengenai judul-judul lainnya seperti *Whalefall*, *Foundation*, *Deep Water*, *Obsession*, *Shelter*, *Colony*, *Insidious: Out of the Further*, *The Great Flood*, *Abigail*, *The Ritual*, *The Book of Boba Fett*, dan *Hawkeye* belum memiliki informasi tambahan di basis pengetahuan saya.\n\nMau saya susun rekomendasi untuk genre lain?",
+    "info": "Input: 2841 | Output: 361 | Thinking: 0 | Total: 3202 | Waktu: 14.02 WIB | RAG: 5 potongan (bm25, dari nama tempat di dokumen) | Dokumen: 5 potongan (hybrid (gemini))",
+    "model": "gemini-3.5-flash-lite",
+    "sumber": [
+     "Mitt",
+     "Winter on Fire: Ukraine's Fight for Freedom",
+     "Wave of Cinema: Filosofi Kopi",
+     "Before the Flood",
+     "Insidious",
+     "[dok] Sinopsis Whalefall (2026) _ Sinopsis Film.pdf: Halaman 5 (bagian 1)",
+     "[dok] Sinopsis Whalefall (2026) _ Sinopsis Film.pdf: Halaman 8",
+     "[dok] Sinopsis Whalefall (2026) _ Sinopsis Film.pdf: Halaman 7",
+     "[dok] Sinopsis Whalefall (2026) _ Sinopsis Film.pdf: Halaman 6",
+     "[dok] Sinopsis Whalefall (2026) _ Sinopsis Film.pdf: Halaman 5 (bagian 2)"
+    ],
+    "detail": [
+     {
+      "judul": "Mitt",
+      "file": "movies.csv",
+      "teks": "Tipe: Movie\nSutradara: Greg Whiteley\nPemeran: Mitt Romney\nNegara: United States\nTahun rilis: 2014\nRating: TV-PG\nDurasi: 93 min\nGenre: Documentaries\nSinopsis: The real Mitt Romney is revealed in this documentary that goes beyond the sound bites with unprecedented access to his 2012 presidential campaign."
+     },
+     {
+      "judul": "Winter on Fire: Ukraine's Fight for Freedom",
+      "file": "movies.csv",
+      "teks": "Tipe: Movie\nSutradara: Evgeny Afineevsky\nNegara: United Kingdom, Ukraine, United States\nTahun rilis: 2015\nRating: TV-MA\nDurasi: 99 min\nGenre: Documentaries, International Movies\nSinopsis: Over 93 days in Ukraine, what started as peaceful student demonstrations became a violent revolution and full-fledged civil rights movement."
+     },
+     {
+      "judul": "Wave of Cinema: Filosofi Kopi",
+      "file": "movies.csv",
+      "teks": "Tipe: Movie\nSutradara: Adriano Rudiman\nPemeran: Maliq & D'Essentials, Fourtwnty, Gede Robi, Nadin Amizah, Ananda Badudu, Leanna Rachel, Rio Dewanto, Chicco Jerikho\nTahun rilis: 2020\nRating: TV-14\nDurasi: 64 min\nGenre: Documentaries, International Movies, Music & Musicals\nSinopsis: In this concert film, artists perform music from the soundtrack of \"Filosofi Kopi,\" which tells the story of coffee and the people who cherish it."
+     },
+     {
+      "judul": "Before the Flood",
+      "file": "movies.csv",
+      "teks": "Tipe: Movie\nSutradara: Fisher Stevens\nPemeran: Leonardo DiCaprio\nNegara: United States\nTahun rilis: 2016\nRating: PG\nDurasi: 97 min\nGenre: Documentaries\nSinopsis: Leonardo DiCaprio crisscrosses the globe to investigate the consequences of man-made globe warming and the measures being taken to reverse it."
+     },
+     {
+      "judul": "Insidious",
+      "file": "movies.csv",
+      "teks": "Tipe: Movie\nSutradara: James Wan\nPemeran: Patrick Wilson, Rose Byrne, Lin Shaye, Ty Simpkins, Barbara Hershey, Leigh Whannell, Angus Sampson, Andrew Astor, Joseph Bishara\nNegara: United States, Canada\nTahun rilis: 2010\nRating: PG-13\nDurasi: 103 min\nGenre: Horror Movies, Thrillers\nSinopsis: A family moves into a new home, where their son falls into a coma and eerie events begin to reveal something far more sinister is lurking in the house."
+     }
+    ]
+   }
+  ],
+  "diubah": "2026-12-02 14:02:52"
+ }
+}
